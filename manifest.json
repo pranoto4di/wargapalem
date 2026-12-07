@@ -1,0 +1,19 @@
+{
+  "name": "Jamaah Pengajian Warga Palem RT 27 RW 10",
+  "short_name": "Pengajian Palem",
+  "description": "Aplikasi Jadwal & Rekap Iuran Jamaah Pengajian Warga Palem RT 27 RW 10 Bohar, Taman, Sidoarjo",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#047857",
+  "theme_color": "#047857",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
